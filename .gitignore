@@ -1,0 +1,48 @@
+# Secrets - never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*_secret.*
+*.enc
+keys.json
+credentials.json
+service-account*.json
+id_rsa
+id_ed25519
+id_ecdsa
+*.ppk
+*.jks
+*.keystore
+*.pfx
+*.p12
+.npmrc
+.netrc
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Local data and databases
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
